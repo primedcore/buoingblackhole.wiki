@@ -1,4 +1,4 @@
-### The main concept for the game is simple.
+### The main concept for Buoing is simple.
 
 You control a ball, which happens to be a black hole, absorbing stars around it.
 
