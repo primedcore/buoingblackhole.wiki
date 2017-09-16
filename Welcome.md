@@ -4,4 +4,4 @@ This is a GitHub repository Wiki containing useful information for explaining th
 
 **For more information, visit the pages down below:**
 
-* [[Buoing concept|Buoing game core concept]]
+* [[Buoing concept|Buoing core game concept]]
