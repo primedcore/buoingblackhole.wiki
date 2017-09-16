@@ -1,4 +1,5 @@
-# Hello,
+Hello,
+# Welcome to the Buoing game Wiki!
 This is a GitHub repository Wiki containing useful information
 
 for explaining the game core and concept and how it functions!
